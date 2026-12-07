@@ -255,8 +255,8 @@ probe,sj_div,account_id,companies,coverage
 단기금융상품,CF,ifrs-full_AdjustmentsForDecreaseIncreaseInOtherFinancialAssets,1,0%
 단기금융상품,BS,ifrs-full_CashEquivalents,1,0%
 단기금융상품,CF,ifrs-full_InterestReceivedClassifiedAsInvestingActivities,1,0%
-당기순이익,CIS,ifrs-full_ProfitLoss,2737,98%
-당기순이익,SCE,ifrs-full_ProfitLoss,2713,97%
+당기순이익,CIS,ifrs-full_ProfitLoss,2738,98%
+당기순이익,SCE,ifrs-full_ProfitLoss,2714,97%
 당기순이익,CIS,ifrs_ProfitLoss,2015,72%
 당기순이익,SCE,ifrs_ProfitLoss,1956,70%
 당기순이익,CF,ifrs-full_ProfitLoss,1821,65%
@@ -380,8 +380,8 @@ probe,sj_div,account_id,companies,coverage
 당기순이익,CIS,ifrs-full_ComprehensiveIncome,1,0%
 당기순이익,CIS,ifrs_ComprehensiveIncome,1,0%
 리스부채,CF,dart_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,2009,72%
-리스부채,BS,ifrs-full_NoncurrentLeaseLiabilities,1939,69%
-리스부채,BS,ifrs-full_CurrentLeaseLiabilities,1920,69%
+리스부채,BS,ifrs-full_NoncurrentLeaseLiabilities,1941,69%
+리스부채,BS,ifrs-full_CurrentLeaseLiabilities,1921,69%
 리스부채,CF,ifrs-full_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,1710,61%
 리스부채,CF,-표준계정코드 미사용-,1250,45%
 리스부채,CF,ifrs_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,1058,38%
@@ -392,10 +392,10 @@ probe,sj_div,account_id,companies,coverage
 리스부채,CF,dart_ProceedsFromFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,357,13%
 리스부채,BS,dart_NonCurrentFinanceLeaseLiabilities,273,10%
 리스부채,BS,dart_CurentPortionOfFinanceLeaseLiabilities,272,10%
-리스부채,CF,dart_AdjustmentsForIncreaseDecreaseInLeaseLiabilities,109,4%
+리스부채,CF,dart_AdjustmentsForIncreaseDecreaseInLeaseLiabilities,110,4%
 리스부채,CF,dart_AdjustmentsForIncreaseDecreaseInFinanceLeaseLiabilities,87,3%
 리스부채,BS,ifrs-full_LeaseLiabilities,80,3%
-리스부채,CF,dart_PaymentsOfLeaseLiabilities,38,1%
+리스부채,CF,dart_PaymentsOfLeaseLiabilities,39,1%
 리스부채,CF,dart_ProceedsFromLeaseLiabilitiesClassifiedAsFinancingActivities,26,1%
 리스부채,BS,ifrs-full_OtherNoncurrentFinancialLiabilities,18,1%
 리스부채,BS,ifrs-full_OtherCurrentFinancialLiabilities,18,1%
@@ -507,7 +507,7 @@ probe,sj_div,account_id,companies,coverage
 리스부채,BS,ifrs_OtherNoncurrentNonfinancialLiabilities,1,0%
 리스부채,BS,dart_CurrentFinancialLiabilitiesHeldForTrading,1,0%
 리스부채,BS,ifrs-full_CurrentFinancialLiabilitiesAtAmortisedCost,1,0%
-매출액,CIS,ifrs-full_Revenue,2483,89%
+매출액,CIS,ifrs-full_Revenue,2485,89%
 매출액,CIS,ifrs_Revenue,1812,65%
 매출액,IS,ifrs-full_Revenue,231,8%
 매출액,IS,ifrs_Revenue,220,8%
@@ -532,7 +532,7 @@ probe,sj_div,account_id,companies,coverage
 매출액,CIS,dart_RevenueFromSaleOfGoodsMerchandise,1,0%
 매출액,IS,ifrs-full_RevenueFromContractsWithCustomers,1,0%
 매출액,IS,ifrs-full_RevenueFromSaleOfGoods,1,0%
-매출총이익,CIS,ifrs-full_GrossProfit,2323,83%
+매출총이익,CIS,ifrs-full_GrossProfit,2324,83%
 매출총이익,CIS,ifrs_GrossProfit,1757,63%
 매출총이익,IS,ifrs-full_GrossProfit,210,8%
 매출총이익,IS,ifrs_GrossProfit,204,7%
@@ -667,7 +667,7 @@ probe,sj_div,account_id,companies,coverage
 사채,CF,dart_ProceedsFromConvertibleBonds,1170,42%
 사채,BS,-표준계정코드 미사용-,1024,37%
 사채,SCE,-표준계정코드 미사용-,1010,36%
-사채,BS,dart_CurrentPortionOfConvertibleBonds,986,35%
+사채,BS,dart_CurrentPortionOfConvertibleBonds,987,35%
 사채,CF,dart_RepaymentsOfConvertibleBonds,969,35%
 사채,BS,dart_ConvertibleBonds,878,31%
 사채,CF,dart_RepaymentsOfBonds,867,31%
@@ -704,7 +704,7 @@ probe,sj_div,account_id,companies,coverage
 사채,SCE,dart_DebtForEquitySwaps,92,3%
 사채,BS,ifrs-full_CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings,81,3%
 사채,SCE,dart_ProceedsFromConvertibleBonds,76,3%
-사채,SCE,dart_RepaymentsOfConvertibleBonds,71,3%
+사채,SCE,dart_RepaymentsOfConvertibleBonds,73,3%
 사채,BS,dart_ConversionRightsAdjustmentOfConvertibleBonds,56,2%
 사채,CF,dart_ProceedsFromExerciseOfConvertibleRightOrWarrant,55,2%
 사채,CF,ifrs-full_ProceedsFromIssueOfBondsNotesAndDebentures,53,2%
@@ -731,9 +731,9 @@ probe,sj_div,account_id,companies,coverage
 사채,BS,ifrs-full_OtherCurrentBorrowingsAndCurrentPortionOfOtherNoncurrentBorrowings,28,1%
 사채,BS,ifrs_ShorttermBorrowings,28,1%
 사채,BS,dart_RedemptionPremiumOnConvertibleBonds,27,1%
+사채,SCE,dart_RepaymentOfConvertibleInstruments,24,1%
 사채,CIS,dart_LossesFromRedemptionOfBondsFinancialExpense,24,1%
 사채,BS,ifrs_OtherNoncurrentFinancialLiabilities,24,1%
-사채,SCE,dart_RepaymentOfConvertibleInstruments,23,1%
 사채,BS,ifrs-full_Borrowings,23,1%
 사채,SCE,dart_ProceedsFromExerciseOfConvertibleRightOrWarrant,22,1%
 사채,CF,dart_RepaymentsOfConvertibleInstruments,22,1%
@@ -747,9 +747,9 @@ probe,sj_div,account_id,companies,coverage
 사채,CF,ifrs_PaymentsToAcquireOrRedeemEntitysShares,18,1%
 사채,SCE,ifrs_IncreaseDecreaseThroughTransfersAndOtherChangesEquity,18,1%
 사채,SCE,dart_ProceedsFromExchangeableBond,18,1%
+사채,CF,dart_ProceedsFromIssueOfConvertibleInstruments,17,1%
 사채,BS,ifrs_NoncurrentPayables,17,1%
 사채,BS,dart_BondWithWarrantNet,16,1%
-사채,CF,dart_ProceedsFromIssueOfConvertibleInstruments,16,1%
 사채,CF,dart_DecreaseInShortTermBonds,16,1%
 사채,CIS,dart_GainsFromRedemptionOfBonds,16,1%
 사채,BS,dart_DiscountOnConvertibleBonds,15,1%
@@ -967,7 +967,7 @@ probe,sj_div,account_id,companies,coverage
 사채,CF,dart_AdjustmentsForGainOnDispositionOfTangibleAssets,1,0%
 사채,SCE,dart_GainsLossesOnActuarialValuation,1,0%
 사채,SCE,dart_DispositionOfTreasuryShares,1,0%
-영업이익,CIS,dart_OperatingIncomeLoss,2552,91%
+영업이익,CIS,dart_OperatingIncomeLoss,2553,91%
 영업이익,CIS,ifrs-full_ProfitLossFromContinuingOperations,765,27%
 영업이익,CIS,ifrs-full_ProfitLossFromDiscontinuedOperations,703,25%
 영업이익,CIS,ifrs_ProfitLossFromContinuingOperations,511,18%
@@ -1059,10 +1059,10 @@ probe,sj_div,account_id,companies,coverage
 영업이익,CIS,dart_DilutedEarningsLossPerSharePreferredStockFromDiscontinuedOperations,1,0%
 영업이익,CIS,ifrs-full_OtherOperatingIncomeExpense,1,0%
 영업이익,CF,ifrs-full_OtherInflowsOutflowsOfCashClassifiedAsOperatingActivities,1,0%
-영업활동현금흐름,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,2740,98%
+영업활동현금흐름,CF,ifrs-full_CashFlowsFromUsedInOperatingActivities,2741,98%
 영업활동현금흐름,CF,ifrs_CashFlowsFromUsedInOperatingActivities,2012,72%
 영업활동현금흐름,CF,-표준계정코드 미사용-,324,12%
-영업활동현금흐름,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,111,4%
+영업활동현금흐름,CF,dart_AdjustmentsForAssetsLiabilitiesOfOperatingActivities,112,4%
 영업활동현금흐름,CF,ifrs-full_CashFlowsFromUsedInOperations,66,2%
 영업활동현금흐름,CF,dart_ProfitLossForStatementOfCashFlows,28,1%
 영업활동현금흐름,CF,dart_NetCashflowsFromUsedInOperations,26,1%
@@ -1088,7 +1088,7 @@ probe,sj_div,account_id,companies,coverage
 유동자산,BS,ifrs-full_CurrentAssets,2643,95%
 유동자산,BS,ifrs_CurrentAssets,2009,72%
 유동자산,BS,-표준계정코드 미사용-,24,1%
-이자비용,CIS,ifrs-full_FinanceCosts,2462,88%
+이자비용,CIS,ifrs-full_FinanceCosts,2463,88%
 이자비용,CIS,ifrs_FinanceCosts,1792,64%
 이자비용,CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,1183,42%
 이자비용,CF,dart_AdjustmentsForInterestExpenses,891,32%
@@ -1213,7 +1213,7 @@ probe,sj_div,account_id,companies,coverage
 이자비용,CF,dart_AdjustmentsForInterestIncome,1,0%
 이자비용,CF,ifrs-full_InterestIncomeOnFinancialAssetsDesignatedAtFairValueThroughProfitOrLoss,1,0%
 이자비용,CF,ifrs_PaymentsOfFinanceLeaseLiabilitiesClassifiedAsFinancingActivities,1,0%
-지배주주순이익,BS,ifrs-full_EquityAttributableToOwnersOfParent,2176,78%
+지배주주순이익,BS,ifrs-full_EquityAttributableToOwnersOfParent,2177,78%
 지배주주순이익,CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,2080,74%
 지배주주순이익,CIS,ifrs-full_ProfitLossAttributableToOwnersOfParent,1927,69%
 지배주주순이익,BS,ifrs_EquityAttributableToOwnersOfParent,1490,53%
@@ -1266,6 +1266,7 @@ probe,sj_div,account_id,companies,coverage
 지배주주순이익,CF,ifrs-full_DividendsPaidClassifiedAsFinancingActivities,2,0%
 지배주주순이익,BS,dart_ElementsOfOtherStockholdersEquity,2,0%
 지배주주순이익,CF,ifrs-full_PaymentsFromChangesInOwnershipInterestsInSubsidiaries,2,0%
+지배주주순이익,SCE,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,2,0%
 지배주주순이익,SCE,ifrs_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,1,0%
 지배주주순이익,CIS,ifrs-full_ComprehensiveIncomeFromDiscontinuedOperationsAttributableToNoncontrollingInterests,1,0%
 지배주주순이익,SCE,ifrs-full_DividendsRecognisedAsDistributionsToOwnersOfParentRelatingToPriorYears,1,0%
@@ -1284,20 +1285,19 @@ probe,sj_div,account_id,companies,coverage
 지배주주순이익,BS,ifrs_IssuedCapital,1,0%
 지배주주순이익,CIS,ifrs-full_ComprehensiveIncomeFromContinuingOperationsAttributableToNoncontrollingInterests,1,0%
 지배주주순이익,CIS,ifrs-full_ProfitLossFromContinuingOperations,1,0%
-지배주주순이익,SCE,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,1,0%
 지배주주순이익,CIS,ifrs-full_DividendsPaidToEquityHoldersOfParentClassifiedAsFinancingActivities,1,0%
 지배주주순이익,IS,ifrs_BasicEarningsLossPerShareFromContinuingOperations,1,0%
 지배주주순이익,BS,dart_CapitalSurplus,1,0%
-차입금,CF,dart_ProceedsFromShortTermBorrowings,2334,84%
-차입금,CF,dart_RepaymentsOfShortTermBorrowings,2288,82%
-차입금,BS,ifrs-full_ShorttermBorrowings,2229,80%
-차입금,BS,dart_LongTermBorrowingsGross,2224,80%
-차입금,CF,dart_ProceedsFromLongTermBorrowings,2010,72%
-차입금,CF,dart_RepaymentsOfLongTermBorrowings,1938,69%
+차입금,CF,dart_ProceedsFromShortTermBorrowings,2335,84%
+차입금,CF,dart_RepaymentsOfShortTermBorrowings,2289,82%
+차입금,BS,ifrs-full_ShorttermBorrowings,2230,80%
+차입금,BS,dart_LongTermBorrowingsGross,2225,80%
+차입금,CF,dart_ProceedsFromLongTermBorrowings,2011,72%
+차입금,CF,dart_RepaymentsOfLongTermBorrowings,1939,69%
 차입금,BS,ifrs_ShorttermBorrowings,1602,57%
 차입금,CF,-표준계정코드 미사용-,1591,57%
 차입금,BS,dart_ShortTermBorrowings,1535,55%
-차입금,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,1155,41%
+차입금,BS,ifrs-full_CurrentPortionOfLongtermBorrowings,1156,41%
 차입금,BS,-표준계정코드 미사용-,1042,37%
 차입금,CF,ifrs-full_RepaymentsOfBorrowingsClassifiedAsFinancingActivities,959,34%
 차입금,BS,ifrs_CurrentPortionOfLongtermBorrowings,878,31%
@@ -1305,8 +1305,8 @@ probe,sj_div,account_id,companies,coverage
 차입금,BS,ifrs-full_NoncurrentPortionOfNoncurrentLoansReceived,519,19%
 차입금,BS,ifrs-full_LongtermBorrowings,492,18%
 차입금,CF,ifrs-full_ProceedsFromBorrowingsClassifiedAsFinancingActivities,444,16%
-차입금,BS,ifrs-full_CurrentLoansReceivedAndCurrentPortionOfNoncurrentLoansReceived,421,15%
-차입금,CF,ifrs-full_RepaymentsOfCurrentBorrowings,408,15%
+차입금,BS,ifrs-full_CurrentLoansReceivedAndCurrentPortionOfNoncurrentLoansReceived,422,15%
+차입금,CF,ifrs-full_RepaymentsOfCurrentBorrowings,410,15%
 차입금,CF,ifrs_ProceedsFromBorrowingsClassifiedAsFinancingActivities,306,11%
 차입금,BS,ifrs-full_CurrentBorrowingsAndCurrentPortionOfNoncurrentBorrowings,229,8%
 차입금,BS,dart_CurrentLoansReceived,205,7%
@@ -1317,7 +1317,7 @@ probe,sj_div,account_id,companies,coverage
 차입금,BS,ifrs-full_OtherCurrentBorrowingsAndCurrentPortionOfOtherNoncurrentBorrowings,97,3%
 차입금,CF,dart_AdjustmentsForGainsOnRedemptionOfBorrowings,77,3%
 차입금,BS,dart_LongTermTradeAndOtherNonCurrentPayables,74,3%
-차입금,CF,ifrs-full_CashFlowsFromUsedInIncreaseDecreaseInCurrentBorrowings,65,2%
+차입금,CF,ifrs-full_CashFlowsFromUsedInIncreaseDecreaseInCurrentBorrowings,66,2%
 차입금,CF,ifrs-full_RepaymentsOfNoncurrentBorrowings,65,2%
 차입금,CF,dart_IncreaseDecreaseInLongtermBorrowings,60,2%
 차입금,CF,ifrs-full_ProceedsFromNoncurrentBorrowings,55,2%
@@ -1419,17 +1419,17 @@ probe,sj_div,account_id,companies,coverage
 차입금,BS,ifrs-full_CurrentBondsIssuedAndCurrentPortionOfNoncurrentBondsIssued,1,0%
 차입금,CF,dart_CashReceiptsFromFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsFinancingActivities,1,0%
 차입금,CF,dart_CashPaymentsForFutureContractsForwardContractsOptionContractsAndSwapContractsClassifiedAsFinancingActivities,1,0%
-현금성자산,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,2764,99%
-현금성자산,BS,ifrs-full_CashAndCashEquivalents,2712,97%
-현금성자산,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,2704,97%
-현금성자산,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,2429,87%
-현금성자산,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,2253,81%
+현금성자산,CF,dart_CashAndCashEquivalentsAtBeginningOfPeriodCf,2765,99%
+현금성자산,BS,ifrs-full_CashAndCashEquivalents,2713,97%
+현금성자산,CF,dart_CashAndCashEquivalentsAtEndOfPeriodCf,2705,97%
+현금성자산,CF,ifrs-full_EffectOfExchangeRateChangesOnCashAndCashEquivalents,2430,87%
+현금성자산,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,2254,81%
 현금성자산,BS,ifrs_CashAndCashEquivalents,2020,72%
 현금성자산,CF,ifrs_IncreaseDecreaseInCashAndCashEquivalents,1745,62%
 현금성자산,CF,ifrs_EffectOfExchangeRateChangesOnCashAndCashEquivalents,1614,58%
 현금성자산,CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,1574,56%
 현금성자산,CF,ifrs_IncreaseDecreaseInCashAndCashEquivalentsBeforeEffectOfExchangeRateChanges,1072,38%
-현금성자산,CF,-표준계정코드 미사용-,1039,37%
+현금성자산,CF,-표준계정코드 미사용-,1040,37%
 현금성자산,CF,ifrs-full_CashAndCashEquivalents,68,2%
 현금성자산,BS,-표준계정코드 미사용-,57,2%
 현금성자산,CF,ifrs-full_CashAndCashEquivalentsInSubsidiaryOrBusinessesAcquiredOrDisposed2013,21,1%

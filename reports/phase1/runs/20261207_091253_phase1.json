@@ -1,0 +1,2079 @@
+{
+ "command": "phase1",
+ "started": "2026-12-07T09:12:53.293337+09:00",
+ "finished": "2026-12-07T10:42:04.009337+09:00",
+ "ok": true,
+ "secret_scan_hits": [],
+ "results": {
+  "cmd_krx": {
+   "start": "2017-01-01",
+   "end": "2026-12-07",
+   "saved": 41,
+   "skipped": 10060,
+   "trading_days_touched": 2432,
+   "stopped": null,
+   "kept_nonempty": [],
+   "suspicious_empty_days": [],
+   "fetch_errors": 0,
+   "fetch_error_samples": [],
+   "calls": 41,
+   "errors": 0,
+   "budget": 6000
+  },
+  "cmd_kind": {
+   "date": "20261207",
+   "rows": 201
+  },
+  "cmd_dart": {
+   "companies_done": 28,
+   "of": 28,
+   "stopped": null,
+   "per_company": [
+    {
+     "corp_code": "00126380",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 0,
+     "xbrl_ok": 0,
+     "audit_probe": {
+      "keys": [
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "-",
+       "adt_opinion": null
+      },
+      "parsed": [
+       null,
+       null
+      ]
+     },
+     "name": "삼성전자"
+    },
+    {
+     "corp_code": "00164779",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 6,
+     "xbrl_ok": 6,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제68기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "SK하이닉스"
+    },
+    {
+     "corp_code": "00164742",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 9,
+     "xbrl_ok": 9,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제49기",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "현대자동차"
+    },
+    {
+     "corp_code": "00266961",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 6,
+     "xbrl_ok": 6,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제17기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "NAVER"
+    },
+    {
+     "corp_code": "00356361",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 5,
+     "xbrl_ok": 5,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제15기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "LG화학"
+    },
+    {
+     "corp_code": "00258801",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 16,
+     "xbrl_ok": 15,
+     "audit_probe": {
+      "keys": [
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "-",
+       "adt_opinion": null
+      },
+      "parsed": [
+       null,
+       null
+      ]
+     },
+     "name": "카카오"
+    },
+    {
+     "corp_code": "00120021",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 1,
+     "xbrl_ok": 1,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제54기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "LG"
+    },
+    {
+     "corp_code": "00181712",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 6,
+     "xbrl_ok": 6,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제 25기 (당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "SK"
+    },
+    {
+     "corp_code": "00156600",
+     "acc_mt": "12",
+     "reports": 18,
+     "fs_ok": 16,
+     "fs_none": 2,
+     "amended": 7,
+     "xbrl_ok": 6,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "core_adt_matter",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "emphs_matter",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제35기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "한주라이트메탈"
+    },
+    {
+     "corp_code": "00217947",
+     "acc_mt": "12",
+     "reports": 45,
+     "fs_ok": 41,
+     "fs_none": 4,
+     "amended": 5,
+     "xbrl_ok": 5,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제25기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "신세계건설"
+    },
+    {
+     "corp_code": "01596656",
+     "acc_mt": "12",
+     "reports": 20,
+     "fs_ok": 16,
+     "fs_none": 4,
+     "amended": 2,
+     "xbrl_ok": 2,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제2기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "메쎄이상"
+    },
+    {
+     "corp_code": "00150536",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 4,
+     "xbrl_ok": 4,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제38기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "진양제약"
+    },
+    {
+     "corp_code": "00120562",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 38,
+     "fs_none": 10,
+     "amended": 5,
+     "xbrl_ok": 4,
+     "audit_probe": {
+      "keys": [
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "-",
+       "adt_opinion": null
+      },
+      "parsed": [
+       null,
+       null
+      ]
+     },
+     "name": "롯데지주"
+    },
+    {
+     "corp_code": "01725160",
+     "acc_mt": "12",
+     "reports": 10,
+     "fs_ok": 10,
+     "fs_none": 0,
+     "amended": 0,
+     "xbrl_ok": 0,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "core_adt_matter",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제1기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "한화플러스제4호스팩"
+    },
+    {
+     "corp_code": "00133991",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 4,
+     "xbrl_ok": 4,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제30기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "세아특수강"
+    },
+    {
+     "corp_code": "00205687",
+     "acc_mt": "12",
+     "reports": 51,
+     "fs_ok": 44,
+     "fs_none": 7,
+     "amended": 17,
+     "xbrl_ok": 17,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제31기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "더라미"
+    },
+    {
+     "corp_code": "00390408",
+     "acc_mt": "12",
+     "reports": 50,
+     "fs_ok": 44,
+     "fs_none": 6,
+     "amended": 6,
+     "xbrl_ok": 6,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제25기(당   기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "인크레더블버즈"
+    },
+    {
+     "corp_code": "01109070",
+     "acc_mt": "12",
+     "reports": 32,
+     "fs_ok": 32,
+     "fs_none": 0,
+     "amended": 3,
+     "xbrl_ok": 3,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제20기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "비피도"
+    },
+    {
+     "corp_code": "00101044",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 12,
+     "xbrl_ok": 12,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제57기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "에이프로젠바이오로직스"
+    },
+    {
+     "corp_code": "00141246",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 4,
+     "xbrl_ok": 4,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제34기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "SGC E&C"
+    },
+    {
+     "corp_code": "01264872",
+     "acc_mt": "12",
+     "reports": 22,
+     "fs_ok": 22,
+     "fs_none": 0,
+     "amended": 1,
+     "xbrl_ok": 1,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제14기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "이노뎁"
+    },
+    {
+     "corp_code": "01012987",
+     "acc_mt": "12",
+     "reports": 22,
+     "fs_ok": 22,
+     "fs_none": 0,
+     "amended": 1,
+     "xbrl_ok": 1,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "core_adt_matter",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제14기 (당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "아모센스"
+    },
+    {
+     "corp_code": "00301112",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 1,
+     "xbrl_ok": 1,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제25기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "삼화네트웍스"
+    },
+    {
+     "corp_code": "01566248",
+     "acc_mt": "12",
+     "reports": 22,
+     "fs_ok": 22,
+     "fs_none": 0,
+     "amended": 3,
+     "xbrl_ok": 3,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "core_adt_matter",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "emphs_matter",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제 1 기",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "에코프로에이치엔"
+    },
+    {
+     "corp_code": "00268251",
+     "acc_mt": "12",
+     "reports": 48,
+     "fs_ok": 44,
+     "fs_none": 4,
+     "amended": 7,
+     "xbrl_ok": 7,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제24기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "다산네트웍스"
+    },
+    {
+     "corp_code": "00367871",
+     "acc_mt": "12",
+     "reports": 24,
+     "fs_ok": 24,
+     "fs_none": 0,
+     "amended": 2,
+     "xbrl_ok": 2,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "core_adt_matter",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "emphs_matter",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제24기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "인바이오"
+    },
+    {
+     "corp_code": "00877174",
+     "acc_mt": "06",
+     "reports": 0,
+     "fs_ok": 25,
+     "fs_none": 23,
+     "amended": 0,
+     "xbrl_ok": 0,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "core_adt_matter",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "emphs_matter",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제23기 반기(당반기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "엠브레인"
+    },
+    {
+     "corp_code": "00441243",
+     "acc_mt": "06",
+     "reports": 0,
+     "fs_ok": 40,
+     "fs_none": 8,
+     "amended": 0,
+     "xbrl_ok": 0,
+     "audit_probe": {
+      "keys": [
+       "adt_opinion",
+       "adt_reprt_spcmnt_matter",
+       "adtor",
+       "bsns_year",
+       "corp_cls",
+       "corp_code",
+       "corp_name",
+       "rcept_no",
+       "stlm_dt"
+      ],
+      "first": {
+       "bsns_year": "제 14기(당기)",
+       "adt_opinion": "적정"
+      },
+      "parsed": [
+       "적정",
+       true
+      ]
+     },
+     "name": "형지엘리트"
+    }
+   ],
+   "calls": 31,
+   "errors": 0,
+   "budget": 15000
+  },
+  "cmd_universe": {
+   "universe": 2547,
+   "processed": 2547,
+   "stopped": null,
+   "status": {
+    "ok": 2516,
+    "non_dec": 26,
+    "no_reports": 5
+   },
+   "recent": {
+    "recent_filings": 79,
+    "companies": 32,
+    "new_reports": 13,
+    "amended": 22,
+    "fs_refetched": 22
+   },
+   "history": {
+    "targets": 2846,
+    "processed": 2846,
+    "status": {
+     "ok": 2808,
+     "non_dec": 32,
+     "no_reports": 6
+    },
+    "stopped": null,
+    "complete": true,
+    "adj_confirm": {
+     "unverified_events": 3084,
+     "todo": 2575,
+     "checked": 2575,
+     "stopped": null
+    }
+   },
+   "calls": 2642,
+   "errors": 0,
+   "budget": 16000
+  },
+  "cmd_desc": {
+   "targets": 2547,
+   "status": {
+    "cached": 822,
+    "no_annual": 16,
+    "ok": 231,
+    "time_left": 1478
+   },
+   "stopped": null,
+   "with_text": 1039,
+   "calls": 234,
+   "errors": 0,
+   "budget": 3000
+  },
+  "cmd_inventory": {
+   "fs_files": 94801,
+   "companies": 2793,
+   "distinct_accounts": 4066
+  },
+  "cmd_adjust": {
+   "stocks": 2884,
+   "events": 3505,
+   "by_class": {
+    "권리락(증자·주식배당 등)": 2352,
+    "주식병합": 298,
+    "인적분할·감자 등 복합": 97,
+    "미세 기준가 조정": 33,
+    "기준가 상향(감자 등)": 703,
+    "주식분할": 22
+   },
+   "continuity_worst_pp": 0.005,
+   "continuity_fail": [],
+   "continuity_fail_count": 0,
+   "confirmed": 1013,
+   "unconfirmed_checked": 2044,
+   "fdr_cross_check": {
+    "available": true,
+    "results": {
+     "000020": {
+      "name": "동화약품",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -17.921,
+      "fdr_pct": -20.249,
+      "diff_pp": 2.328,
+      "events": 1
+     },
+     "000040": {
+      "name": "다이나맥",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -54.074,
+      "fdr_pct": -55.613,
+      "diff_pp": 1.539,
+      "events": 2
+     },
+     "000050": {
+      "name": "경방",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 8.422,
+      "fdr_pct": 4.795,
+      "diff_pp": 3.628,
+      "events": 1
+     },
+     "000070": {
+      "name": "삼양홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -9.653,
+      "fdr_pct": -11.79,
+      "diff_pp": 2.138,
+      "events": 2
+     },
+     "000080": {
+      "name": "하이트진로",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -11.657,
+      "fdr_pct": -15.195,
+      "diff_pp": 3.538,
+      "events": 1
+     },
+     "000087": {
+      "name": "하이트진로2우B",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -21.419,
+      "fdr_pct": -23.718,
+      "diff_pp": 2.299,
+      "events": 2
+     },
+     "000100": {
+      "name": "유한양행",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -31.018,
+      "fdr_pct": -34.874,
+      "diff_pp": 3.856,
+      "events": 1
+     },
+     "000105": {
+      "name": "유한양행우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -34.863,
+      "fdr_pct": -37.654,
+      "diff_pp": 2.79,
+      "events": 1
+     },
+     "000120": {
+      "name": "CJ대한통운",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -14.655,
+      "fdr_pct": -17.225,
+      "diff_pp": 2.571,
+      "events": 1
+     },
+     "000140": {
+      "name": "하이트진로홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -25.429,
+      "fdr_pct": -27.596,
+      "diff_pp": 2.167,
+      "events": 1
+     },
+     "000145": {
+      "name": "하이트진로홀딩스우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -29.11,
+      "fdr_pct": -27.015,
+      "diff_pp": -2.095,
+      "events": 1
+     },
+     "000150": {
+      "name": "두산",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 3.885,
+      "fdr_pct": 9.238,
+      "diff_pp": -5.353,
+      "events": 1
+     },
+     "000155": {
+      "name": "두산우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -30.022,
+      "fdr_pct": -29.459,
+      "diff_pp": -0.562,
+      "events": 1
+     },
+     "000157": {
+      "name": "두산2우B",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -48.769,
+      "fdr_pct": -47.875,
+      "diff_pp": -0.894,
+      "events": 1
+     },
+     "000180": {
+      "name": "성창기업지주",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -29.374,
+      "fdr_pct": -28.154,
+      "diff_pp": -1.22,
+      "events": 2
+     },
+     "0001A0": {
+      "name": "덕양에너젠",
+      "from": "20260130",
+      "to": "20261204",
+      "ours_pct": -80.676,
+      "fdr_pct": -81.148,
+      "diff_pp": 0.472,
+      "events": 1
+     },
+     "000210": {
+      "name": "DL",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 9.256,
+      "fdr_pct": 2.296,
+      "diff_pp": 6.96,
+      "events": 1
+     },
+     "000215": {
+      "name": "DL우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -12.945,
+      "fdr_pct": -15.958,
+      "diff_pp": 3.013,
+      "events": 1
+     },
+     "000220": {
+      "name": "유유제약",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -11.504,
+      "fdr_pct": -12.673,
+      "diff_pp": 1.169,
+      "events": 1
+     },
+     "000225": {
+      "name": "유유제약1우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -22.425,
+      "fdr_pct": -23.233,
+      "diff_pp": 0.808,
+      "events": 1
+     },
+     "000227": {
+      "name": "유유제약2우B",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -23.76,
+      "fdr_pct": -27.178,
+      "diff_pp": 3.418,
+      "events": 1
+     },
+     "000230": {
+      "name": "일동홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -40.847,
+      "fdr_pct": -42.475,
+      "diff_pp": 1.628,
+      "events": 1
+     },
+     "000240": {
+      "name": "한국앤컴퍼니",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -11.345,
+      "fdr_pct": -16.73,
+      "diff_pp": 5.385,
+      "events": 1
+     },
+     "000270": {
+      "name": "기아",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -1.731,
+      "fdr_pct": -3.048,
+      "diff_pp": 1.317,
+      "events": 1
+     },
+     "000300": {
+      "name": "DH오토넥스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 0.0,
+      "fdr_pct": 0.0,
+      "diff_pp": 0.0,
+      "events": 1
+     },
+     "000320": {
+      "name": "노루홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -58.412,
+      "fdr_pct": -58.698,
+      "diff_pp": 0.286,
+      "events": 1
+     },
+     "000325": {
+      "name": "노루홀딩스우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -21.213,
+      "fdr_pct": -20.779,
+      "diff_pp": -0.434,
+      "events": 1
+     },
+     "000370": {
+      "name": "한화손해보험",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 4.182,
+      "fdr_pct": 0.797,
+      "diff_pp": 3.384,
+      "events": 1
+     },
+     "000390": {
+      "name": "SP삼화",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -3.778,
+      "fdr_pct": -5.366,
+      "diff_pp": 1.588,
+      "events": 1
+     },
+     "000400": {
+      "name": "롯데손해보험",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 48.112,
+      "fdr_pct": 47.568,
+      "diff_pp": 0.544,
+      "events": 1
+     },
+     "000430": {
+      "name": "대원강업",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 9.694,
+      "fdr_pct": 8.258,
+      "diff_pp": 1.436,
+      "events": 1
+     },
+     "000440": {
+      "name": "중앙에너비스",
+      "from": "20250910",
+      "to": "20261204",
+      "ours_pct": -34.989,
+      "fdr_pct": -37.007,
+      "diff_pp": 2.018,
+      "events": 1
+     },
+     "000480": {
+      "name": "CR홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -23.059,
+      "fdr_pct": -20.459,
+      "diff_pp": -2.6,
+      "events": 1
+     },
+     "000490": {
+      "name": "대동",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -53.395,
+      "fdr_pct": -55.988,
+      "diff_pp": 2.594,
+      "events": 1
+     },
+     "0004V0": {
+      "name": "엔비알모션",
+      "from": "20260114",
+      "to": "20261204",
+      "ours_pct": -74.214,
+      "fdr_pct": -74.393,
+      "diff_pp": 0.179,
+      "events": 1
+     },
+     "0004Y0": {
+      "name": "디비금융제14호스팩",
+      "from": "20250910",
+      "to": "20261204",
+      "ours_pct": -0.98,
+      "fdr_pct": -0.25,
+      "diff_pp": -0.73,
+      "events": 7
+     },
+     "000500": {
+      "name": "가온전선",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 618.653,
+      "fdr_pct": 660.138,
+      "diff_pp": -41.484,
+      "events": 2
+     },
+     "000520": {
+      "name": "삼일제약",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -25.382,
+      "fdr_pct": -28.142,
+      "diff_pp": 2.76,
+      "events": 1
+     },
+     "000540": {
+      "name": "흥국화재",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -30.276,
+      "fdr_pct": -32.497,
+      "diff_pp": 2.221,
+      "events": 1
+     },
+     "000545": {
+      "name": "흥국화재우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -20.453,
+      "fdr_pct": -23.49,
+      "diff_pp": 3.037,
+      "events": 1
+     },
+     "000590": {
+      "name": "CS홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -17.85,
+      "fdr_pct": -20.686,
+      "diff_pp": 2.836,
+      "events": 1
+     },
+     "000640": {
+      "name": "동아제약",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -6.838,
+      "fdr_pct": -9.0,
+      "diff_pp": 2.162,
+      "events": 2
+     },
+     "000660": {
+      "name": "SK하이닉스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 288.319,
+      "fdr_pct": 283.082,
+      "diff_pp": 5.237,
+      "events": 1
+     },
+     "000670": {
+      "name": "영풍",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -33.5,
+      "fdr_pct": -36.034,
+      "diff_pp": 2.534,
+      "events": 2
+     },
+     "000680": {
+      "name": "LS네트웍스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -40.588,
+      "fdr_pct": -42.892,
+      "diff_pp": 2.304,
+      "events": 1
+     },
+     "000700": {
+      "name": "유수홀딩스",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 14.321,
+      "fdr_pct": 7.301,
+      "diff_pp": 7.02,
+      "events": 1
+     },
+     "000720": {
+      "name": "현대건설",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 45.29,
+      "fdr_pct": 35.333,
+      "diff_pp": 9.957,
+      "events": 1
+     },
+     "000725": {
+      "name": "현대건설우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -18.165,
+      "fdr_pct": -20.756,
+      "diff_pp": 2.591,
+      "events": 1
+     },
+     "000760": {
+      "name": "이화산업",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -2.698,
+      "fdr_pct": -10.413,
+      "diff_pp": 7.716,
+      "events": 1
+     },
+     "0007C0": {
+      "name": "아크릴",
+      "from": "20251216",
+      "to": "20261204",
+      "ours_pct": -80.048,
+      "fdr_pct": -80.478,
+      "diff_pp": 0.43,
+      "events": 1
+     },
+     "0007J0": {
+      "name": "인벤테라",
+      "from": "20260402",
+      "to": "20261204",
+      "ours_pct": -76.935,
+      "fdr_pct": -76.823,
+      "diff_pp": -0.112,
+      "events": 1
+     },
+     "000810": {
+      "name": "삼성화재",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 26.318,
+      "fdr_pct": 19.787,
+      "diff_pp": 6.53,
+      "events": 1
+     },
+     "000815": {
+      "name": "삼성화재우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 9.531,
+      "fdr_pct": 5.078,
+      "diff_pp": 4.454,
+      "events": 1
+     },
+     "000850": {
+      "name": "화천기공",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -4.168,
+      "fdr_pct": -8.031,
+      "diff_pp": 3.864,
+      "events": 1
+     },
+     "000860": {
+      "name": "강남제비스코",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 1.966,
+      "fdr_pct": 1.141,
+      "diff_pp": 0.825,
+      "events": 1
+     },
+     "000880": {
+      "name": "한화",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -23.195,
+      "fdr_pct": -25.388,
+      "diff_pp": 2.192,
+      "events": 2
+     },
+     "00088K": {
+      "name": "한화3우B",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -35.059,
+      "fdr_pct": -36.899,
+      "diff_pp": 1.84,
+      "events": 2
+     },
+     "000890": {
+      "name": "보해양조",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -44.27,
+      "fdr_pct": -43.137,
+      "diff_pp": -1.133,
+      "events": 1
+     },
+     "0008Z0": {
+      "name": "에스엔시스",
+      "from": "20250910",
+      "to": "20261204",
+      "ours_pct": -56.491,
+      "fdr_pct": -57.143,
+      "diff_pp": 0.652,
+      "events": 1
+     },
+     "000910": {
+      "name": "유니온",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -46.535,
+      "fdr_pct": -46.763,
+      "diff_pp": 0.229,
+      "events": 1
+     },
+     "000950": {
+      "name": "전방",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -13.09,
+      "fdr_pct": -17.398,
+      "diff_pp": 4.307,
+      "events": 1
+     },
+     "000970": {
+      "name": "한국주철관",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -6.673,
+      "fdr_pct": -9.22,
+      "diff_pp": 2.547,
+      "events": 1
+     },
+     "000990": {
+      "name": "DB하이텍",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 47.999,
+      "fdr_pct": 45.594,
+      "diff_pp": 2.405,
+      "events": 1
+     },
+     "0009K0": {
+      "name": "에임드바이오",
+      "from": "20251204",
+      "to": "20261204",
+      "ours_pct": -59.458,
+      "fdr_pct": -60.0,
+      "diff_pp": 0.542,
+      "events": 1
+     },
+     "001000": {
+      "name": "신라섬유",
+      "from": "20250910",
+      "to": "20261204",
+      "ours_pct": -76.676,
+      "fdr_pct": -78.73,
+      "diff_pp": 2.054,
+      "events": 2
+     },
+     "001020": {
+      "name": "페이퍼코리아",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -47.318,
+      "fdr_pct": -50.111,
+      "diff_pp": 2.793,
+      "events": 2
+     },
+     "001040": {
+      "name": "CJ",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -33.389,
+      "fdr_pct": -35.381,
+      "diff_pp": 1.992,
+      "events": 1
+     },
+     "001045": {
+      "name": "CJ우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -38.027,
+      "fdr_pct": -39.628,
+      "diff_pp": 1.602,
+      "events": 1
+     },
+     "00104K": {
+      "name": "CJ4우(전환)",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -22.353,
+      "fdr_pct": -24.107,
+      "diff_pp": 1.754,
+      "events": 1
+     },
+     "001060": {
+      "name": "JW중외제약",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 7.93,
+      "fdr_pct": 5.134,
+      "diff_pp": 2.796,
+      "events": 1
+     },
+     "001065": {
+      "name": "JW중외제약우",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -24.542,
+      "fdr_pct": -25.271,
+      "diff_pp": 0.729,
+      "events": 1
+     },
+     "001067": {
+      "name": "JW중외제약2우B",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -15.937,
+      "fdr_pct": -16.025,
+      "diff_pp": 0.088,
+      "events": 1
+     },
+     "001070": {
+      "name": "대한방직",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -13.617,
+      "fdr_pct": -14.222,
+      "diff_pp": 0.605,
+      "events": 1
+     },
+     "001080": {
+      "name": "MH머트리얼즈",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 34.72,
+      "fdr_pct": 38.559,
+      "diff_pp": -3.839,
+      "events": 2
+     },
+     "0010F0": {
+      "name": "보원케미칼",
+      "from": "20260403",
+      "to": "20261204",
+      "ours_pct": -73.364,
+      "fdr_pct": -74.09,
+      "diff_pp": 0.727,
+      "events": 1
+     },
+     "0010S0": {
+      "name": "와이즈플래닛컴퍼니",
+      "from": "20260923",
+      "to": "20261204",
+      "ours_pct": -87.831,
+      "fdr_pct": -88.293,
+      "diff_pp": 0.462,
+      "events": 1
+     },
+     "0010V0": {
+      "name": "제이피아이헬스케어",
+      "from": "20250910",
+      "to": "20261204",
+      "ours_pct": -63.508,
+      "fdr_pct": -65.376,
+      "diff_pp": 1.868,
+      "events": 1
+     },
+     "001120": {
+      "name": "LX인터내셔널",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": 10.565,
+      "fdr_pct": 5.477,
+      "diff_pp": 5.087,
+      "events": 1
+     },
+     "001130": {
+      "name": "대한제분",
+      "from": "20250915",
+      "to": "20261204",
+      "ours_pct": -34.034,
+      "fdr_pct": -33.837,
+      "diff_pp": -0.197,
+      "events": 1
+     },
+     "0011A0": {
+      "name": "액스비스",
+      "from": "20260309",
+      "to": "20261204",
+      "ours_pct": -81.786,
+      "fdr_pct": -81.717,
+      "diff_pp": -0.068,
+      "events": 1
+     }
+    }
+   }
+  },
+  "cmd_evaluate": {
+   "companies": 28,
+   "l2_sha256": "50f73a0f9590906333adcc97fca735f3ca04bb06c176d00ee3f9fb7e90718800",
+   "coverage": {
+    "E/P": {
+     "valid": 25,
+     "rate": 1.0,
+     "invalid_reasons": {}
+    },
+    "B/P": {
+     "valid": 25,
+     "rate": 1.0,
+     "invalid_reasons": {}
+    },
+    "EBIT/EV": {
+     "valid": 23,
+     "rate": 0.92,
+     "invalid_reasons": {
+      "EV 비정상": 2
+     }
+    },
+    "EBITDA/EV(실험)": {
+     "valid": 3,
+     "rate": 0.12,
+     "invalid_reasons": {
+      "EBITDA 구성 계정 없음": 22
+     }
+    },
+    "ROE": {
+     "valid": 25,
+     "rate": 1.0,
+     "invalid_reasons": {}
+    },
+    "GP/A": {
+     "valid": 22,
+     "rate": 0.88,
+     "invalid_reasons": {
+      "데이터 없음": 3
+     }
+    },
+    "CFO/NI": {
+     "valid": 15,
+     "rate": 0.6,
+     "invalid_reasons": {
+      "순이익 ≤ 0": 10
+     }
+    },
+    "이자보상배율": {
+     "valid": 25,
+     "rate": 1.0,
+     "invalid_reasons": {}
+    },
+    "영업이익증가율": {
+     "valid": 17,
+     "rate": 0.68,
+     "invalid_reasons": {
+      "값 없음": 8
+     }
+    },
+    "12-1모멘텀": {
+     "valid": 9,
+     "rate": 0.36,
+     "invalid_reasons": {
+      "수정주가 미검증(미확인 기업행위: 20261124 권리락(증자·주식배당 등))": 13,
+      "수정주가 미검증(미확인 기업행위: 20261124 기준가 상향(감자 등))": 1,
+      "가격 이력 부족(13개월 미만)": 2
+     }
+    }
+   }
+  },
+  "cmd_xcheck": {
+   "rows": 368,
+   "status": {
+    "정확 일치": 365,
+    "설명됨: 회사 단위 표기 오류": 1,
+    "설명됨: 회사가 전체 순이익 기재": 2
+   },
+   "by_item": {
+    "revenue": {
+     "정확 일치": 49
+    },
+    "op_income": {
+     "정확 일치": 49
+    },
+    "ni_total": {
+     "정확 일치": 49
+    },
+    "assets": {
+     "정확 일치": 49
+    },
+    "liabilities": {
+     "정확 일치": 49
+    },
+    "equity_total": {
+     "정확 일치": 49
+    },
+    "equity_owners": {
+     "정확 일치": 49
+    },
+    "ni_owners": {
+     "정확 일치": 22,
+     "설명됨: 회사 단위 표기 오류": 1,
+     "설명됨: 회사가 전체 순이익 기재": 2
+    }
+   },
+   "flagged": [
+    {
+     "name": "한주라이트메탈",
+     "period": "2025Q4",
+     "item": "ni_owners",
+     "ours": -2741692510.0,
+     "external": -2741692510000000.0,
+     "diff_pct": 99.9999,
+     "status": "설명됨: 회사 단위 표기 오류",
+     "our_confidence": "id",
+     "our_accounts": "ifrs-full_ProfitLossAttributableToOwnersOfParent:지배기업의 소유주에게 귀속되는 당기순이익(손실)",
+     "source": "사업보고서 배당 항목 (연결)당기순이익(백만원)",
+     "note": "배당 항목에 원 단위 금액을 백만원 칸에 기재 — 우리 값과 원 단위로 정확히 일치"
+    },
+    {
+     "name": "에이프로젠바이오로직스",
+     "period": "2025Q4",
+     "item": "ni_owners",
+     "ours": -170330530390.0,
+     "external": -168297000000.0,
+     "diff_pct": 1.2083,
+     "status": "설명됨: 회사가 전체 순이익 기재",
+     "our_confidence": "id",
+     "our_accounts": "ifrs-full_ProfitLossAttributableToOwnersOfParent:지배기업 소유주지분",
+     "source": "사업보고서 배당 항목 (연결)당기순이익(백만원)",
+     "note": "배당 항목 값이 지배+비지배 합계(당기순이익 -168,296,872,201)와 일치 — 지배 귀속분이 아님"
+    },
+    {
+     "name": "다산네트웍스",
+     "period": "2025Q4",
+     "item": "ni_owners",
+     "ours": -7170811062.0,
+     "external": 4191000000.0,
+     "diff_pct": 271.1002,
+     "status": "설명됨: 회사가 전체 순이익 기재",
+     "our_confidence": "id",
+     "our_accounts": "ifrs-full_ProfitLossAttributableToOwnersOfParent:지배기업의 소유주지분",
+     "source": "사업보고서 배당 항목 (연결)당기순이익(백만원)",
+     "note": "배당 항목 값이 지배+비지배 합계(당기순이익 4,191,427,824)와 일치 — 지배 귀속분이 아님"
+    }
+   ],
+   "calls": 0,
+   "errors": 0,
+   "budget": 15000
+  },
+  "cmd_screen": {
+   "asof_price": "20261204",
+   "universe_collected": 2547,
+   "universe_total": 2547,
+   "collection_complete": true,
+   "evaluated": 2516,
+   "build_status": {
+    "ok": 2515,
+    "no_financials": 1
+   },
+   "ranked": 471,
+   "ranked_v2": 357,
+   "groups": {
+    "G02": 14,
+    "G03": 5,
+    "G04": 2,
+    "G05": 28,
+    "G06": 23,
+    "G07": 58,
+    "G08": 16,
+    "G09": 6,
+    "G10": 27,
+    "G11": 13,
+    "G12": 33,
+    "G13": 58,
+    "G14": 25,
+    "G15": 33,
+    "G16": 39,
+    "G17": 78,
+    "G18": 29,
+    "G19": 6,
+    "G20": 1,
+    "G21": 6,
+    "G22": 16,
+    "G23": 40,
+    "G24": 15,
+    "G25": 7,
+    "G26": 12,
+    "G27": 61,
+    "G28": 6,
+    "G29": 33,
+    "G30": 41,
+    "G31": 2,
+    "G32": 30,
+    "G33": 27,
+    "G34": 3,
+    "G35": 46,
+    "G36": 11,
+    "G37": 16,
+    "G38": 16
+   },
+   "exclusions": {
+    "20일 평균 거래대금 5억 미만": 1487,
+    "시가총액 500억 미만": 767,
+    "적자(TTM 지배주주 순이익 < 0)": 249,
+    "추세 지표 부족": 222,
+    "관리종목": 188,
+    "거래정지(최근 5거래일 거래 없음)": 104,
+    "금융업(D-06)": 75,
+    "상장 1년 미만": 67,
+    "퀄리티 지표 부족": 56,
+    "F-스코어 2.2 ≤ 3": 40,
+    "투자주의환기종목": 34,
+    "비교 대상 부족(사업군 6개 < 10, D-26)": 24,
+    "안정성 지표 부족": 19,
+    "가치 지표 부족": 17,
+    "F-스코어 2.6 ≤ 3": 14,
+    "F-스코어 1.1 ≤ 3": 10,
+    "비교 대상 부족(사업군 7개 < 10, D-26)": 7,
+    "비교 대상 부족(사업군 5개 < 10, D-26)": 5,
+    "F-스코어 1.3 ≤ 3": 5,
+    "F-스코어 0.0 ≤ 3": 5,
+    "비교 대상 부족(사업군 2개 < 10, D-26)": 4,
+    "비교 대상 부족(사업군 3개 < 10, D-26)": 3,
+    "비교 대상 부족(사업군 1개 < 10, D-26)": 1,
+    "감사·검토의견 비적정(의견 거절, 2022Q2)": 1,
+    "자본잠식(지배주주 자본 ≤ 0)": 1,
+    "사용 가능한 재무 없음": 1
+   },
+   "prev_asof": "20261120",
+   "fin_ranked": 42,
+   "div_payers": 1091,
+   "status": {
+    "built_at": "2026-12-07T10:40+09:00",
+    "warnings": [],
+    "history": {
+     "processed": 2846,
+     "targets": 2846,
+     "complete": true
+    },
+    "kind_admin": {
+     "date": "20261207",
+     "count": 201
+    }
+   },
+   "has_us": true,
+   "validation": {
+    "status": "실패",
+    "from": "2022.04",
+    "to": "2026.11",
+    "cagr": -0.051112619902137224,
+    "ew": -0.011321465596341618,
+    "kospi": 0.1446212184114597
+   },
+   "published": true
+  },
+  "cmd_forward": {
+   "snapshot": null,
+   "v2_supplement": null,
+   "snapshots": 1,
+   "last": {
+    "from": "20261113",
+    "to": "20261204",
+    "complete": false,
+    "universe_ew": 0.04387041444215953,
+    "priced": 573,
+    "ranked": 573,
+    "top20_hybrid": 0.05220323653923089,
+    "top20_hybrid_excess": 0.008332822097071362,
+    "top20_v1": 0.04923661830335593,
+    "top20_v1_excess": 0.005366203861196399,
+    "top20_v2": 0.051667698660348906,
+    "top20_v2_excess": 0.007797284218189378,
+    "quintile_vs_sector": {
+     "1": -0.00970867262021033,
+     "2": -0.01800238803106733,
+     "3": -0.012294716280384848,
+     "4": 0.013526367662534075,
+     "5": 0.026288075452601523
+    },
+    "quintile_ret": {
+     "1": 0.03102978042394963,
+     "2": 0.02829139108213649,
+     "3": 0.03583723103532723,
+     "4": 0.05619500046309697,
+     "5": 0.06781715775041736
+    },
+    "quintile_v2_vs_sector": {
+     "1": -0.007161809418826004,
+     "2": -0.0024317359015814605,
+     "3": -0.011683988558429169,
+     "4": -0.011788206601828747,
+     "5": 0.024055705390975023
+    }
+   }
+  },
+  "cmd_determinism": {
+   "run1": "50f73a0f9590906333adcc97fca735f3ca04bb06c176d00ee3f9fb7e90718800",
+   "run2": "50f73a0f9590906333adcc97fca735f3ca04bb06c176d00ee3f9fb7e90718800",
+   "identical": true
+  }
+ },
+ "log": [
+  "[09:14:04] KRX 백필 결과: {'start': '2017-01-01', 'end': '2026-12-07', 'saved': 41, 'skipped': 10060, 'trading_days_touched': 2432, 'stopped': None, 'kept_nonempty': [], 'suspicious_empty_days': [], 'fetch_errors': 0, 'fetch_error_samples': [], 'calls': 41, 'errors': 0, 'budget': 6000}",
+  "[09:14:08] DART 삼성전자: 보고서 48, 재무 44/48, 정정 0 (XBRL 0)",
+  "[09:14:10] DART SK하이닉스: 보고서 48, 재무 44/48, 정정 6 (XBRL 6)",
+  "[09:14:12] DART 현대자동차: 보고서 48, 재무 44/48, 정정 9 (XBRL 9)",
+  "[09:14:13] DART NAVER: 보고서 48, 재무 44/48, 정정 6 (XBRL 6)",
+  "[09:14:15] DART LG화학: 보고서 48, 재무 44/48, 정정 5 (XBRL 5)",
+  "[09:14:17] DART 카카오: 보고서 48, 재무 44/48, 정정 16 (XBRL 15)",
+  "[09:14:18] DART LG: 보고서 48, 재무 44/48, 정정 1 (XBRL 1)",
+  "[09:14:20] DART SK: 보고서 48, 재무 44/48, 정정 6 (XBRL 6)",
+  "[09:14:21] DART 한주라이트메탈: 보고서 18, 재무 16/18, 정정 7 (XBRL 6)",
+  "[09:14:23] DART 신세계건설: 보고서 45, 재무 41/45, 정정 5 (XBRL 5)",
+  "[09:14:24] DART 메쎄이상: 보고서 20, 재무 16/20, 정정 2 (XBRL 2)",
+  "[09:14:26] DART 진양제약: 보고서 48, 재무 44/48, 정정 4 (XBRL 4)",
+  "[09:14:28] DART 롯데지주: 보고서 48, 재무 38/48, 정정 5 (XBRL 4)",
+  "[09:14:29] DART 한화플러스제4호스팩: 보고서 10, 재무 10/10, 정정 0 (XBRL 0)",
+  "[09:14:30] DART 세아특수강: 보고서 48, 재무 44/48, 정정 4 (XBRL 4)",
+  "[09:14:32] DART 더라미: 보고서 51, 재무 44/51, 정정 17 (XBRL 17)",
+  "[09:14:34] DART 인크레더블버즈: 보고서 50, 재무 44/50, 정정 6 (XBRL 6)",
+  "[09:14:35] DART 비피도: 보고서 32, 재무 32/32, 정정 3 (XBRL 3)",
+  "[09:16:56] DART 에이프로젠바이오로직스: 보고서 48, 재무 44/48, 정정 12 (XBRL 12)",
+  "[09:16:57] DART SGC E&C: 보고서 48, 재무 44/48, 정정 4 (XBRL 4)",
+  "[09:16:58] DART 이노뎁: 보고서 22, 재무 22/22, 정정 1 (XBRL 1)",
+  "[09:16:59] DART 아모센스: 보고서 22, 재무 22/22, 정정 1 (XBRL 1)",
+  "[09:17:01] DART 삼화네트웍스: 보고서 48, 재무 44/48, 정정 1 (XBRL 1)",
+  "[09:17:02] DART 에코프로에이치엔: 보고서 22, 재무 22/22, 정정 3 (XBRL 3)",
+  "[09:17:04] DART 다산네트웍스: 보고서 48, 재무 44/48, 정정 7 (XBRL 7)",
+  "[09:17:05] DART 인바이오: 보고서 24, 재무 24/24, 정정 2 (XBRL 2)",
+  "[09:17:06] DART 엠브레인: 보고서 0, 재무 25/48, 정정 0 (XBRL 0)",
+  "[09:17:08] DART 형지엘리트: 보고서 0, 재무 40/48, 정정 0 (XBRL 0)",
+  "[09:26:50] 과거 이력 수집: {\"targets\": 2846, \"processed\": 2846, \"status\": {\"ok\": 2808, \"non_dec\": 32, \"no_reports\": 6}, \"stopped\": null, \"complete\": true}",
+  "[10:11:29] 전 종목 수집: {\"universe\": 2547, \"processed\": 2547, \"stopped\": null, \"status\": {\"ok\": 2516, \"non_dec\": 26, \"no_reports\": 5}, \"recent\": {\"recent_filings\": 79, \"companies\": 32, \"new_reports\": 13, \"amended\": 22, \"fs_refetched\": 22}, \"history\": {\"targets\": 2846, \"processed\": 2846, \"status\": {\"ok\": 2808, \"non_dec\": 32, \"no_reports\": 6}, \"stopped\": null, \"complete\": true, \"adj_confirm\": {\"unverified_events\": 3084, \"todo\": 2575, \"checked\": 2575, \"stopped\": null}}, \"calls\": 2642, \"errors\": 0, \"budget\": 16000}",
+  "[10:28:12] 회사 개요(B): {'targets': 2547, 'status': {'cached': 822, 'no_annual': 16, 'ok': 231, 'time_left': 1478}, 'stopped': None, 'with_text': 1039, 'calls': 234, 'errors': 0, 'budget': 3000}",
+  "[10:30:24] 계정 인벤토리: {'fs_files': 94801, 'companies': 2793, 'distinct_accounts': 4066}",
+  "[10:32:12] 수정주가: {'stocks': 2884, 'events': 3505, 'by_class': {'권리락(증자·주식배당 등)': 2352, '주식병합': 298, '인적분할·감자 등 복합': 97, '미세 기준가 조정': 33, '기준가 상향(감자 등)': 703, '주식분할': 22}, 'continuity_worst_pp': 0.005, 'continuity_fail': [], 'continuity_fail_count': 0, 'confirmed': 1013, 'unconfirmed_checked': 2044, 'fdr_cross_check': {'available': True, 'results': {'000020': {'name': '동화약품', 'from': '20250915', 'to': '20261204', 'ours_pct': -17.921, 'fdr_pct': -20.249, 'diff_pp': 2.328, 'events': 1}, '000040': {'name': '다이나맥', 'from': '20250915', 'to': '20261204', 'ours_pct': -54.074, 'fdr_pct': -55.613, 'diff_pp': 1.539, 'events': 2}, '000050': {'name': '경방', 'from': '20250915', 'to': '20261204', 'ours_pct': 8.422, 'fdr_pct': 4.795, 'diff_pp': 3.628, 'events': 1}, '000070': {'name': '삼양홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': -9.653, 'fdr_pct': -11.79, 'diff_pp': 2.138, 'events': 2}, '000080': {'name': '하이트진로', 'from': '20250915', 'to': '20261204', 'ours_pct': -11.657, 'fdr_pct': -15.195, 'diff_pp': 3.538, 'events': 1}, '000087': {'name': '하이트진로2우B', 'from': '20250915', 'to': '20261204', 'ours_pct': -21.419, 'fdr_pct': -23.718, 'diff_pp': 2.299, 'events': 2}, '000100': {'name': '유한양행', 'from': '20250915', 'to': '20261204', 'ours_pct': -31.018, 'fdr_pct': -34.874, 'diff_pp': 3.856, 'events': 1}, '000105': {'name': '유한양행우', 'from': '20250915', 'to': '20261204', 'ours_pct': -34.863, 'fdr_pct': -37.654, 'diff_pp': 2.79, 'events': 1}, '000120': {'name': 'CJ대한통운', 'from': '20250915', 'to': '20261204', 'ours_pct': -14.655, 'fdr_pct': -17.225, 'diff_pp': 2.571, 'events': 1}, '000140': {'name': '하이트진로홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': -25.429, 'fdr_pct': -27.596, 'diff_pp': 2.167, 'events': 1}, '000145': {'name': '하이트진로홀딩스우', 'from': '20250915', 'to': '20261204', 'ours_pct': -29.11, 'fdr_pct': -27.015, 'diff_pp': -2.095, 'events': 1}, '000150': {'name': '두산', 'from': '20250915', 'to': '20261204', 'ours_pct': 3.885, 'fdr_pct': 9.238, 'diff_pp': -5.353, 'events': 1}, '000155': {'name': '두산우', 'from': '20250915', 'to': '20261204', 'ours_pct': -30.022, 'fdr_pct': -29.459, 'diff_pp': -0.562, 'events': 1}, '000157': {'name': '두산2우B', 'from': '20250915', 'to': '20261204', 'ours_pct': -48.769, 'fdr_pct': -47.875, 'diff_pp': -0.894, 'events': 1}, '000180': {'name': '성창기업지주', 'from': '20250915', 'to': '20261204', 'ours_pct': -29.374, 'fdr_pct': -28.154, 'diff_pp': -1.22, 'events': 2}, '0001A0': {'name': '덕양에너젠', 'from': '20260130', 'to': '20261204', 'ours_pct': -80.676, 'fdr_pct': -81.148, 'diff_pp': 0.472, 'events': 1}, '000210': {'name': 'DL', 'from': '20250915', 'to': '20261204', 'ours_pct': 9.256, 'fdr_pct': 2.296, 'diff_pp': 6.96, 'events': 1}, '000215': {'name': 'DL우', 'from': '20250915', 'to': '20261204', 'ours_pct': -12.945, 'fdr_pct': -15.958, 'diff_pp': 3.013, 'events': 1}, '000220': {'name': '유유제약', 'from': '20250915', 'to': '20261204', 'ours_pct': -11.504, 'fdr_pct': -12.673, 'diff_pp': 1.169, 'events': 1}, '000225': {'name': '유유제약1우', 'from': '20250915', 'to': '20261204', 'ours_pct': -22.425, 'fdr_pct': -23.233, 'diff_pp': 0.808, 'events': 1}, '000227': {'name': '유유제약2우B', 'from': '20250915', 'to': '20261204', 'ours_pct': -23.76, 'fdr_pct': -27.178, 'diff_pp': 3.418, 'events': 1}, '000230': {'name': '일동홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': -40.847, 'fdr_pct': -42.475, 'diff_pp': 1.628, 'events': 1}, '000240': {'name': '한국앤컴퍼니', 'from': '20250915', 'to': '20261204', 'ours_pct': -11.345, 'fdr_pct': -16.73, 'diff_pp': 5.385, 'events': 1}, '000270': {'name': '기아', 'from': '20250915', 'to': '20261204', 'ours_pct': -1.731, 'fdr_pct': -3.048, 'diff_pp': 1.317, 'events': 1}, '000300': {'name': 'DH오토넥스', 'from': '20250915', 'to': '20261204', 'ours_pct': 0.0, 'fdr_pct': 0.0, 'diff_pp': 0.0, 'events': 1}, '000320': {'name': '노루홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': -58.412, 'fdr_pct': -58.698, 'diff_pp': 0.286, 'events': 1}, '000325': {'name': '노루홀딩스우', 'from': '20250915', 'to': '20261204', 'ours_pct': -21.213, 'fdr_pct': -20.779, 'diff_pp': -0.434, 'events': 1}, '000370': {'name': '한화손해보험', 'from': '20250915', 'to': '20261204', 'ours_pct': 4.182, 'fdr_pct': 0.797, 'diff_pp': 3.384, 'events': 1}, '000390': {'name': 'SP삼화', 'from': '20250915', 'to': '20261204', 'ours_pct': -3.778, 'fdr_pct': -5.366, 'diff_pp': 1.588, 'events': 1}, '000400': {'name': '롯데손해보험', 'from': '20250915', 'to': '20261204', 'ours_pct': 48.112, 'fdr_pct': 47.568, 'diff_pp': 0.544, 'events': 1}, '000430': {'name': '대원강업', 'from': '20250915', 'to': '20261204', 'ours_pct': 9.694, 'fdr_pct': 8.258, 'diff_pp': 1.436, 'events': 1}, '000440': {'name': '중앙에너비스', 'from': '20250910', 'to': '20261204', 'ours_pct': -34.989, 'fdr_pct': -37.007, 'diff_pp': 2.018, 'events': 1}, '000480': {'name': 'CR홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': -23.059, 'fdr_pct': -20.459, 'diff_pp': -2.6, 'events': 1}, '000490': {'name': '대동', 'from': '20250915', 'to': '20261204', 'ours_pct': -53.395, 'fdr_pct': -55.988, 'diff_pp': 2.594, 'events': 1}, '0004V0': {'name': '엔비알모션', 'from': '20260114', 'to': '20261204', 'ours_pct': -74.214, 'fdr_pct': -74.393, 'diff_pp': 0.179, 'events': 1}, '0004Y0': {'name': '디비금융제14호스팩', 'from': '20250910', 'to': '20261204', 'ours_pct': -0.98, 'fdr_pct': -0.25, 'diff_pp': -0.73, 'events': 7}, '000500': {'name': '가온전선', 'from': '20250915', 'to': '20261204', 'ours_pct': 618.653, 'fdr_pct': 660.138, 'diff_pp': -41.484, 'events': 2}, '000520': {'name': '삼일제약', 'from': '20250915', 'to': '20261204', 'ours_pct': -25.382, 'fdr_pct': -28.142, 'diff_pp': 2.76, 'events': 1}, '000540': {'name': '흥국화재', 'from': '20250915', 'to': '20261204', 'ours_pct': -30.276, 'fdr_pct': -32.497, 'diff_pp': 2.221, 'events': 1}, '000545': {'name': '흥국화재우', 'from': '20250915', 'to': '20261204', 'ours_pct': -20.453, 'fdr_pct': -23.49, 'diff_pp': 3.037, 'events': 1}, '000590': {'name': 'CS홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': -17.85, 'fdr_pct': -20.686, 'diff_pp': 2.836, 'events': 1}, '000640': {'name': '동아제약', 'from': '20250915', 'to': '20261204', 'ours_pct': -6.838, 'fdr_pct': -9.0, 'diff_pp': 2.162, 'events': 2}, '000660': {'name': 'SK하이닉스', 'from': '20250915', 'to': '20261204', 'ours_pct': 288.319, 'fdr_pct': 283.082, 'diff_pp': 5.237, 'events': 1}, '000670': {'name': '영풍', 'from': '20250915', 'to': '20261204', 'ours_pct': -33.5, 'fdr_pct': -36.034, 'diff_pp': 2.534, 'events': 2}, '000680': {'name': 'LS네트웍스', 'from': '20250915', 'to': '20261204', 'ours_pct': -40.588, 'fdr_pct': -42.892, 'diff_pp': 2.304, 'events': 1}, '000700': {'name': '유수홀딩스', 'from': '20250915', 'to': '20261204', 'ours_pct': 14.321, 'fdr_pct': 7.301, 'diff_pp': 7.02, 'events': 1}, '000720': {'name': '현대건설', 'from': '20250915', 'to': '20261204', 'ours_pct': 45.29, 'fdr_pct': 35.333, 'diff_pp': 9.957, 'events': 1}, '000725': {'name': '현대건설우', 'from': '20250915', 'to': '20261204', 'ours_pct': -18.165, 'fdr_pct': -20.756, 'diff_pp': 2.591, 'events': 1}, '000760': {'name': '이화산업', 'from': '20250915', 'to': '20261204', 'ours_pct': -2.698, 'fdr_pct': -10.413, 'diff_pp': 7.716, 'events': 1}, '0007C0': {'name': '아크릴', 'from': '20251216', 'to': '20261204', 'ours_pct': -80.048, 'fdr_pct': -80.478, 'diff_pp': 0.43, 'events': 1}, '0007J0': {'name': '인벤테라', 'from': '20260402', 'to': '20261204', 'ours_pct': -76.935, 'fdr_pct': -76.823, 'diff_pp': -0.112, 'events': 1}, '000810': {'name': '삼성화재', 'from': '20250915', 'to': '20261204', 'ours_pct': 26.318, 'fdr_pct': 19.787, 'diff_pp': 6.53, 'events': 1}, '000815': {'name': '삼성화재우', 'from': '20250915', 'to': '20261204', 'ours_pct': 9.531, 'fdr_pct': 5.078, 'diff_pp': 4.454, 'events': 1}, '000850': {'name': '화천기공', 'from': '20250915', 'to': '20261204', 'ours_pct': -4.168, 'fdr_pct': -8.031, 'diff_pp': 3.864, 'events': 1}, '000860': {'name': '강남제비스코', 'from': '20250915', 'to': '20261204', 'ours_pct': 1.966, 'fdr_pct': 1.141, 'diff_pp': 0.825, 'events': 1}, '000880': {'name': '한화', 'from': '20250915', 'to': '20261204', 'ours_pct': -23.195, 'fdr_pct': -25.388, 'diff_pp': 2.192, 'events': 2}, '00088K': {'name': '한화3우B', 'from': '20250915', 'to': '20261204', 'ours_pct': -35.059, 'fdr_pct': -36.899, 'diff_pp': 1.84, 'events': 2}, '000890': {'name': '보해양조', 'from': '20250915', 'to': '20261204', 'ours_pct': -44.27, 'fdr_pct': -43.137, 'diff_pp': -1.133, 'events': 1}, '0008Z0': {'name': '에스엔시스', 'from': '20250910', 'to': '20261204', 'ours_pct': -56.491, 'fdr_pct': -57.143, 'diff_pp': 0.652, 'events': 1}, '000910': {'name': '유니온', 'from': '20250915', 'to': '20261204', 'ours_pct': -46.535, 'fdr_pct': -46.763, 'diff_pp': 0.229, 'events': 1}, '000950': {'name': '전방', 'from': '20250915', 'to': '20261204', 'ours_pct': -13.09, 'fdr_pct': -17.398, 'diff_pp': 4.307, 'events': 1}, '000970': {'name': '한국주철관', 'from': '20250915', 'to': '20261204', 'ours_pct': -6.673, 'fdr_pct': -9.22, 'diff_pp': 2.547, 'events': 1}, '000990': {'name': 'DB하이텍', 'from': '20250915', 'to': '20261204', 'ours_pct': 47.999, 'fdr_pct': 45.594, 'diff_pp': 2.405, 'events': 1}, '0009K0': {'name': '에임드바이오', 'from': '20251204', 'to': '20261204', 'ours_pct': -59.458, 'fdr_pct': -60.0, 'diff_pp': 0.542, 'events': 1}, '001000': {'name': '신라섬유', 'from': '20250910', 'to': '20261204', 'ours_pct': -76.676, 'fdr_pct': -78.73, 'diff_pp': 2.054, 'events': 2}, '001020': {'name': '페이퍼코리아', 'from': '20250915', 'to': '20261204', 'ours_pct': -47.318, 'fdr_pct': -50.111, 'diff_pp': 2.793, 'events': 2}, '001040': {'name': 'CJ', 'from': '20250915', 'to': '20261204', 'ours_pct': -33.389, 'fdr_pct': -35.381, 'diff_pp': 1.992, 'events': 1}, '001045': {'name': 'CJ우', 'from': '20250915', 'to': '20261204', 'ours_pct': -38.027, 'fdr_pct': -39.628, 'diff_pp': 1.602, 'events': 1}, '00104K': {'name': 'CJ4우(전환)', 'from': '20250915', 'to': '20261204', 'ours_pct': -22.353, 'fdr_pct': -24.107, 'diff_pp': 1.754, 'events': 1}, '001060': {'name': 'JW중외제약', 'from': '20250915', 'to': '20261204', 'ours_pct': 7.93, 'fdr_pct': 5.134, 'diff_pp': 2.796, 'events': 1}, '001065': {'name': 'JW중외제약우', 'from': '20250915', 'to': '20261204', 'ours_pct': -24.542, 'fdr_pct': -25.271, 'diff_pp': 0.729, 'events': 1}, '001067': {'name': 'JW중외제약2우B', 'from': '20250915', 'to': '20261204', 'ours_pct': -15.937, 'fdr_pct': -16.025, 'diff_pp': 0.088, 'events': 1}, '001070': {'name': '대한방직', 'from': '20250915', 'to': '20261204', 'ours_pct': -13.617, 'fdr_pct': -14.222, 'diff_pp': 0.605, 'events': 1}, '001080': {'name': 'MH머트리얼즈', 'from': '20250915', 'to': '20261204', 'ours_pct': 34.72, 'fdr_pct': 38.559, 'diff_pp': -3.839, 'events': 2}, '0010F0': {'name': '보원케미칼', 'from': '20260403', 'to': '20261204', 'ours_pct': -73.364, 'fdr_pct': -74.09, 'diff_pp': 0.727, 'events': 1}, '0010S0': {'name': '와이즈플래닛컴퍼니', 'from': '20260923', 'to': '20261204', 'ours_pct': -87.831, 'fdr_pct': -88.293, 'diff_pp': 0.462, 'events': 1}, '0010V0': {'name': '제이피아이헬스케어', 'from': '20250910', 'to': '20261204', 'ours_pct': -63.508, 'fdr_pct': -65.376, 'diff_pp': 1.868, 'events': 1}, '001120': {'name': 'LX인터내셔널', 'from': '20250915', 'to': '20261204', 'ours_pct': 10.565, 'fdr_pct': 5.477, 'diff_pp': 5.087, 'events': 1}, '001130': {'name': '대한제분', 'from': '20250915', 'to': '20261204', 'ours_pct': -34.034, 'fdr_pct': -33.837, 'diff_pp': -0.197, 'events': 1}, '0011A0': {'name': '액스비스', 'from': '20260309', 'to': '20261204', 'ours_pct': -81.786, 'fdr_pct': -81.717, 'diff_pp': -0.068, 'events': 1}}}}",
+  "[10:32:24] 평가 삼성전자: ok 2026Q3 []",
+  "[10:32:24] 평가 SK하이닉스: ok 2026Q3 []",
+  "[10:32:24] 평가 현대자동차: ok 2026Q3 []",
+  "[10:32:25] 평가 NAVER: ok 2026Q3 []",
+  "[10:32:25] 평가 LG화학: ok 2026Q3 []",
+  "[10:32:27] 평가 카카오: ok 2026Q3 []",
+  "[10:32:27] 평가 LG: ok 2026Q3 []",
+  "[10:32:27] 평가 SK: ok 2026Q3 []",
+  "[10:32:27] 평가 한주라이트메탈: ok 2026Q3 []",
+  "[10:32:27] 평가 신세계건설: no_price  ['KRX 백필 기간에 시세 없음']",
+  "[10:32:28] 평가 메쎄이상: ok 2026Q3 []",
+  "[10:32:28] 평가 진양제약: ok 2026Q3 []",
+  "[10:32:28] 평가 롯데지주: ok 2026Q3 []",
+  "[10:32:28] 평가 한화플러스제4호스팩: ok 2025Q4 ['상장폐지/거래정지: 마지막 거래일 20260414 기준 평가']",
+  "[10:32:28] 평가 세아특수강: ok 2025Q3 ['상장폐지/거래정지: 마지막 거래일 20260211 기준 평가']",
+  "[10:32:29] 평가 더라미: ok 2026Q3 []",
+  "[10:32:29] 평가 인크레더블버즈: ok 2026Q3 []",
+  "[10:32:29] 평가 비피도: ok 2026Q3 []",
+  "[10:32:29] 평가 에이프로젠바이오로직스: ok 2026Q3 []",
+  "[10:32:30] 평가 SGC E&C: ok 2026Q3 []",
+  "[10:32:30] 평가 이노뎁: ok 2026Q3 []",
+  "[10:32:30] 평가 아모센스: ok 2026Q3 []",
+  "[10:32:30] 평가 삼화네트웍스: ok 2026Q3 []",
+  "[10:32:30] 평가 에코프로에이치엔: ok 2026Q3 []",
+  "[10:32:31] 평가 다산네트웍스: ok 2026Q3 []",
+  "[10:32:31] 평가 인바이오: ok 2026Q3 []",
+  "[10:32:31] 평가 엠브레인: excluded_non_dec  ['12월 외 결산 → 1단계 TTM 무효 (DESIGN 4.3)']",
+  "[10:32:31] 평가 형지엘리트: excluded_non_dec  ['12월 외 결산 → 1단계 TTM 무효 (DESIGN 4.3)']",
+  "[10:32:31] 원천값 대조: {'정확 일치': 365, '설명됨: 회사 단위 표기 오류': 1, '설명됨: 회사가 전체 순이익 기재': 2}",
+  "[10:40:57] 스크리너: 순위 471 / 평가 2516",
+  "[10:40:58] 실시간 기록: {\"snapshot\": null, \"snapshots\": 1}"
+ ]
+}
