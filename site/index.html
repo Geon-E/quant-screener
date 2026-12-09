@@ -83,6 +83,15 @@ h1{font-size:19px;font-weight:700;line-height:1.3;margin:0;letter-spacing:-.02em
 .finder input[type=search]:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .finder input[type=search]:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .chipwrap{position:relative}
+/* 종가 조회 (prices.json) */
+.quotes{display:grid;gap:8px}
+.qcard{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:12px 16px}
+.qcard .qn{font-weight:700;font-size:16px} .qcard .qn small{font-weight:500;color:var(--muted);font-size:12.5px;margin-left:6px}
+.qcard .qp{font-size:20px;font-weight:700;letter-spacing:-.01em} .qcard .qp small{font-size:12.5px;font-weight:500;color:var(--muted);margin-left:4px}
+.qcard .qc{font-weight:600;font-variant-numeric:tabular-nums} .qcard .qprev{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.qcard .qa{margin-left:auto;display:flex;gap:8px} .qcard .qa a,.qcard .qa button{font:inherit;font-size:13px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:var(--r-md);padding:6px 10px;cursor:pointer;text-decoration:none}
+.qcard .qa a:hover,.qcard .qa button:hover{border-color:var(--accent);color:var(--accent)}
+.qnote{font-size:12.5px;color:var(--muted)}
 .chipwrap::after{content:"";position:absolute;top:0;right:-1px;bottom:0;width:40px;background:linear-gradient(90deg,transparent,var(--paper));pointer-events:none}
 .gchips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-right:40px}
 .gchips::-webkit-scrollbar{display:none}
@@ -423,6 +432,7 @@ footer{color:var(--muted);font-size:13px;display:grid;gap:4px;max-width:90ch;pad
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input type="search" id="q" placeholder="종목명 또는 코드 (예: 삼성전자, 005930)" autocomplete="off">
     </div>
+    <div class="quotes" id="quote" hidden aria-live="polite"></div>
     <div class="chipwrap"><div class="gchips" id="gchips" role="group" aria-label="사업군 바로 가기"></div></div>
   </div>
 
@@ -753,7 +763,7 @@ function openSheet(c){
     co.est?`<span>${esc(co.est)}년 설립</span>`:'', hm?`<a href="${esc(hm)}" target="_blank" rel="noopener noreferrer">홈페이지 ↗</a>`:''].filter(Boolean).join('<i aria-hidden="true">·</i>'):'';
   const med=MED[r.gid]||{}, gm=GM[r.gid]||{};
   const kt=(lab,v,m)=>`<div><span>${lab}</span><b>${v}</b><small>${m==null?'업종 중앙값 –':'업종 중앙값 '+m}</small></div>`;
-  const kg=`<div class="kgrid">${kt("PER",r.per==null?'–':num(r.per,1)+'배',gm.per==null?null:num(gm.per,1)+'배')}${kt("PBR",r.pbr==null?'–':num(r.pbr,2)+'배',gm.pbr==null?null:num(gm.pbr,2)+'배')}${kt("ROE",r.m.ROE==null?'–':(r.m.ROE*100).toFixed(1)+'%',gm.roe==null?null:(gm.roe*100).toFixed(1)+'%')}<div><span>시가총액</span><b>${mcap(r.mc)}</b><small>현재가 ${r.px?won(r.px):'–'}</small></div></div>`;
+  const kg=`<div class="kgrid">${kt("PER",r.per==null?'–':num(r.per,1)+'배',gm.per==null?null:num(gm.per,1)+'배')}${kt("PBR",r.pbr==null?'–':num(r.pbr,2)+'배',gm.pbr==null?null:num(gm.pbr,2)+'배')}${kt("ROE",r.m.ROE==null?'–':(r.m.ROE*100).toFixed(1)+'%',gm.roe==null?null:(gm.roe*100).toFixed(1)+'%')}<div><span>시가총액</span><b>${mcap(r.mc)}</b><small>${pxLine(r.c, r.px)}</small></div></div>`;
   const mrows=Object.keys(LABEL).map(k=>`<tr><td class="l">${LABEL[k]}<small>${BUCKET[k]}</small></td>
     <td${r.m[k]==null&&(r.mr||{})[k]?` title="${esc(r.mr[k])}"`:''}>${fmtMetric(k,r.m[k])}</td>
     <td>${k==="PBR-ROE잔차"?D:fmtMetric(k,medv(med[k]))+(medn(med[k])?`<small>n=${medn(med[k])}</small>`:'')}</td>
@@ -940,6 +950,43 @@ document.getElementById("csv").addEventListener("click",()=>{
   const csv="﻿"+lines.map(l=>l.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n");
   try{const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a.download=`screener_${S.asof_price}.csv`; a.click();}catch(e){}
 });
+// ── 전일 종가 (prices.json, 매 거래일 아침 갱신) ──
+let PX=null;
+const md = d => d ? `${+d.slice(4,6)}/${+d.slice(6,8)}` : '';
+function pxLine(c, fallback){
+  const q=PX&&PX.p[c];
+  if(q){ const [,cl,ch,rt]=q; const cls=ch>0?'up':ch<0?'down':'dash';
+    return `종가(${md(PX.date)}) ${won(cl)} <span class="${cls}">${ch>0?'▲':ch<0?'▼':''}${rt==null?'':Math.abs(rt).toFixed(2)+'%'}</span>`; }
+  return fallback ? `종가(${md(S.asof_price)}) ${won(fallback)}` : '종가 –';
+}
+function quote(){
+  const box=document.getElementById("quote"); if(!box) return;
+  const raw=document.getElementById("q").value.trim(); const k=raw.toLowerCase();
+  if(!PX || !raw){ box.hidden=true; box.innerHTML=""; return; }
+  const hit=[];
+  for(const [c,v] of Object.entries(PX.p)){
+    const n=(v[0]||"").toLowerCase();
+    const sc = c===raw ? 0 : n===k ? 1 : n.startsWith(k) ? 2 : (k.length>=2 && n.includes(k)) ? 3 : (/^\d{3,}$/.test(raw) && c.startsWith(raw)) ? 4 : -1;
+    if(sc>=0) hit.push([sc,c,v]);
+  }
+  hit.sort((a,b)=>a[0]-b[0] || (b[2][5]||0)-(a[2][5]||0));   // 같은 일치 정도면 시가총액 큰 순
+  if(!hit.length){ box.hidden=true; box.innerHTML=""; return; }
+  const inData=new Set(ROWS.map(r=>r.c));
+  box.innerHTML = hit.slice(0,3).map(([,c,[n,cl,ch,rt,mk]])=>{
+    const cls=ch>0?'up':ch<0?'down':'dash', sign=ch>0?'▲':ch<0?'▼':'';
+    const prev = ch==null ? null : cl-ch;
+    return `<div class="qcard"><span class="qn">${esc(n)}<small>${c} · ${mk==="KOSPI"?"코스피":"코스닥"}</small></span>
+      <span class="qp">${won(cl)}<small>종가 ${md(PX.date)}</small></span>
+      <span class="qc ${cls}">${sign}${ch==null?'':Math.abs(ch).toLocaleString()+'원'} ${rt==null?'':'('+(rt>0?'+':'')+rt.toFixed(2)+'%)'}</span>
+      <span class="qprev">전일 종가 ${prev==null?'–':won(prev)}</span>
+      <span class="qa">${inData.has(c)?`<button data-open="${c}">점수 보기</button>`:''}<a href="https://finance.naver.com/item/main.naver?code=${c}" target="_blank" rel="noopener">실시간 시세 ↗</a></span></div>`;
+  }).join("") + `<p class="qnote">KRX 일별 시세 기준 (매 거래일 아침 09시 반쯤 전 거래일 종가로 갱신). 장중 가격은 '실시간 시세'에서 확인하세요.</p>`;
+  box.hidden=false;
+}
+if(!US && !LITE){
+  fetch("prices.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ if(j&&j.p){ PX=j; quote(); } }).catch(()=>{});
+  document.getElementById("q").addEventListener("input",quote);
+}
 marketSetup(); head(); glance();
 if(LITE) tab("div"); else tab(location.hash.slice(1)||"home", true);
 </script>

@@ -1272,3 +1272,16 @@ def test_forward_v2_supplement_same_day(tmp_path, monkeypatch):
     assert "000002" not in s["top"]["v2"] and s["top"]["v2"][:2] == ["000001", "000003"]
     snap = F.make_snapshot(out, "20270210")                             # 다음 정기 스냅샷은 v2를 함께 담음
     assert snap["top"]["v2"] == s["top"]["v2"] and "quintiles_v2" in snap
+
+
+def test_prices_build():
+    from qs.prices import build
+    rows = {"KOSPI": [{"ISU_CD": "005930", "ISU_NM": "삼성전자", "TDD_CLSPRC": "71,200", "CMPPREVDD_PRC": "-800",
+                       "FLUC_RT": "-1.11", "MKTCAP": "425000000000000"},
+                      {"ISU_CD": "000000", "ISU_NM": "거래없음", "TDD_CLSPRC": "-"}],
+            "KOSDAQ": [{"ISU_CD": "247540", "ISU_NM": "에코프로비엠", "TDD_CLSPRC": "150000", "CMPPREVDD_PRC": "3000",
+                        "FLUC_RT": "2.04", "MKTCAP": "14670000000000"}]}
+    r = build(rows, "20261208")
+    assert r["date"] == "20261208" and set(r["p"]) == {"005930", "247540"}
+    assert r["p"]["005930"] == ["삼성전자", 71200.0, -800.0, -1.11, "KOSPI", 4250000]
+    assert r["p"]["247540"][4] == "KOSDAQ"

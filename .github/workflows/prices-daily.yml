@@ -1,0 +1,49 @@
+name: prices-daily
+
+# 매 거래일 아침 전일 종가만 갱신 → site/prices.json (2026-12-09 사용자 요청)
+# 점수·데이터 저장소는 건드리지 않음. KRX는 거래일 다음 날 아침에 자료를 공개하므로 09:20 KST에 실행.
+# 필요한 비밀값: KRX_API_KEY
+
+on:
+  schedule:
+    - cron: "20 0 * * 1-5"      # 월~금 09:20 KST (월요일은 금요일 종가)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+env:
+  PYTHONPATH: src
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Fetch latest close
+        env:
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+        run: python -m qs.prices
+      - name: Commit
+        run: |
+          git config user.name "Geon-E"
+          git config user.email "326496254+Geon-E@users.noreply.github.com"
+          git add site/prices.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "전일 종가 갱신 ($(python -c "import json;print(json.load(open('site/prices.json'))['date'])"))"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -q && git push -q; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1
