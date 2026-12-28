@@ -51,7 +51,7 @@ CF,ifrs-full_InterestPaidClassifiedAsOperatingActivities,57214,이자지급(영�
 CIS,ifrs-full_CostOfSales,57132,매출원가(55296) | 영업비용(1018) | II. 매출원가(258) | Ⅱ.매출원가(210)
 CIS,ifrs-full_GrossProfit,56861,매출총이익(54061) | 매출총이익(손실)(1348) | 영업수익(486) | III. 매출총이익(236)
 CF,ifrs-full_PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,56698,유형자산의 취득(54768) | 유형자산의 증가(597) | 투자활동으로 분류된 유형자산의 취득(387) | 유형자산의취득(162)
-SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,56430,"지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동에 따른 증가(감소)/비지배지분의 변동(6757) | 지분법자본변동(5520) | 지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동에 따른 증가(감소), 자본(4731) | 비지배지분의 변동(1868)"
+SCE,ifrs-full_IncreaseDecreaseThroughChangesInOwnershipInterestsInSubsidiariesThatDoNotResultInLossOfControl,56432,"지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동에 따른 증가(감소)/비지배지분의 변동(6757) | 지분법자본변동(5520) | 지배력을 상실하지 않는 종속기업에 대한 소유지분의 변동에 따른 증가(감소), 자본(4731) | 비지배지분의 변동(1868)"
 CIS,ifrs-full_BasicEarningsLossPerShare,56069,기본주당이익(손실)(40107) | 기본주당이익(4863) | 기본주당순이익(1483) | 기본주당손익(1080)
 CF,dart_ProceedsFromShortTermBorrowings,55772,단기차입금의 증가(38144) | 단기차입금의 차입(12396) | 단기차입금의 순증감(1123) | 차입금의 증가(783)
 SCE,dart_ChangesInConsolidatedCompanies,55124,연결대상범위의 변동(35060) | 연결범위의 변동(5052) | 연결범위변동(2822) | 연결실체의 변동(2384)
@@ -70,7 +70,7 @@ SCE,ifrs-full_IssueOfEquity,48728,유상증자(24644) | 지분의 발행(14855) 
 CF,dart_IncreaseInGuaranteeDeposits,48674,임차보증금의 증가(23832) | 보증금의 증가(22148) | 장기보증금의 증가(332) | 기타보증금의 증가(176)
 CF,dart_DecreaseInGuaranteeDeposits,48426,임차보증금의 감소(22153) | 보증금의 감소(21670) | 보증금의 회수(1227) | 임차보증금의 회수(424)
 SCE,ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesOnRemeasurementsOfDefinedBenefitPlans,48277,확정급여제도의 재측정요소(11041) | 순확정급여부채의 재측정요소(8739) | 확정급여제도의재측정요소(8279) | 확정급여제도의 재측정손익(세후기타포괄손익)(7396)
-CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,47975,현금및현금성자산의순증가(감소)(31952) | 현금및현금성자산의 증가(감소)(4177) | 환율변동효과 후의 현금및현금성자산의 순증가(감소)(1640) | 현금및현금성자산의 증감(1211)
+CF,ifrs-full_IncreaseDecreaseInCashAndCashEquivalents,47975,현금및현금성자산의순증가(감소)(31953) | 현금및현금성자산의 증가(감소)(4176) | 환율변동효과 후의 현금및현금성자산의 순증가(감소)(1640) | 현금및현금성자산의 증감(1211)
 CF,dart_ProceedsFromSalesOfShortTermFinancialInstruments,47524,단기금융상품의 처분(27715) | 단기금융상품의 감소(13586) | 단기금융자산의 감소(1513) | 단기금융상품의 순증감(560)
 CF,dart_PurchaseOfShortTermFinancialInstruments,47358,단기금융상품의 취득(30370) | 단기금융상품의 증가(11953) | 단기금융자산의 증가(1191) | 단기금융자산의 취득(602)
 CIS,ifrs-full_ComprehensiveIncomeAttributableToOwnersOfParent,46937,"총 포괄손익, 지배기업의 소유주에게 귀속되는 지분(11716) | 포괄손익, 지배기업의 소유주에게 귀속되는 지분(9541) | 지배기업 소유주지분(4743) | 지배기업소유주지분(4472)"
